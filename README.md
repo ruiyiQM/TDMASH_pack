@@ -1,5 +1,13 @@
 # TDMASH
 
+> **Archived historical reference.** TDMASH_pack is read-only. The
+> `v0.1.0` and `v0.1.1` snapshots remain available. The maintained
+> implementation for the TDMASH paper is on
+> [RADIANT main](https://github.com/ruiyiQM/RADIANT/tree/main).
+> It includes analytic Z-vector NACs, gauge-invariant coherence momentum
+> rescaling, optional time-reversible hopping, and the frozen
+> [ensemble initial conditions](https://github.com/ruiyiQM/RADIANT/blob/main/initial_conditions/ensemble_ic.npz).
+
 Surface Hopping Dynamics on Adiabatic States Propagated with Real-Time TDDFT.
 
 **Implemented by:** Ruiyi Zhou (ETH Zurich) —
